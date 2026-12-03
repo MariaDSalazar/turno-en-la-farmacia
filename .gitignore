@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.zip
+*.json
+*.py
+*.mjs
+*.accdb
+*.png
+_fuente/
+_prueba/
